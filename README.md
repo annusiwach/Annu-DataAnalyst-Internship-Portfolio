@@ -61,6 +61,6 @@ Our exploratory metrics indicated noticeable spending variance between consumer 
 
 ## 🌐 External Project Deliverables
 * **Final Presentation Video Walkthrough:** [Watch the Final Presentation on LinkedIn](https://www.linkedin.com/posts/annu-siwach-89b54a377_dataanalytics-datastorytelling-python-ugcPost-7480699205699649537-lgGE/?utm_source=social_share_send&utm_medium=android_app&rcm=ACoAAF0puHcBb73dezL68bTFgVtAdUow56DoAmE&utm_campaign=copy_link)
-* **Master Deliverable File:** [View Executive Slide Deck PDF]("C:\Users\annus\Downloads\Data-Driven Sales Optimization & Customer Segmentation Analysis.pdf")
+* **Master Deliverable File:** [View Executive Slide Deck PDF](Dta-Driven%20Sales%20Optimization%20%26%20Customer%20Segmentation%20Analysis.pdg)
 * **Corporate Track:** Data Analytics Portfolio | ApexPlanet Software Pvt. Ltd.
 *
