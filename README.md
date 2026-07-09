@@ -20,13 +20,13 @@ The primary objective was to audit historical transaction data, isolate key regi
 
 This master hub indexes the complete development pipeline. Every stage of the 60-day roadmap has been managed across dedicated, standalone sub-repositories:
 
-* **[Task 1: Data Cleaning & Mathematical Profiling Pipeline](https://github.com/your-username/your-task1-repo)**
+* **[Task 1: Data Cleaning & Mathematical Profiling Pipeline](https://github.com/annusiwach/Data-dictionary)**
   * *Focus:* Standardizing text attributes, stripping trailing whitespaces, and resolving missing value fields using distribution medians ($\text{Median} = 41.0$). Programmatically cross-verified mathematical row integrity ($Quantity \times Unit Price = Total Sales$).
-* **[Task 2: Exploratory Data Analysis & Advanced SQL Operations](https://github.com/your-username/your-task2-repo)**
+* **[Task 2: Exploratory Data Analysis & Advanced SQL Operations](https://github.com/annusiwach/task-2)**
   * *Focus:* Running aggregations to unearth structural performance trends, localized demand densities, and primary revenue drivers across categories.
-* **[Task 3: Interactive Business Intelligence Dashboarding](https://github.com/your-username/your-task3-repo)**
+* **[Task 3: Interactive Business Intelligence Dashboarding](https://github.com/annusiwach/task-3)**
   * *Focus:* Designing high-fidelity cross-filtering dashboards to abstract complex tabular files into dynamic, visual operational interfaces.
-* **[Task 4: Data Storytelling & Statistical Validation Testing](https://github.com/your-username/your-task4-repo)**
+* **[Task 4: Data Storytelling & Statistical Validation Testing](https://github.com/annusiwach/task-4)**
   * *Focus:* Translating metrics into corporate slide decks and running a Welch's T-Test to mathematically isolate structural spending variations from random sampling noise ($\alpha=0.05$).
 
 ---
