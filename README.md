@@ -42,7 +42,7 @@ Our exploratory metrics indicated noticeable spending variance between consumer 
 * **Alternative Hypothesis ($H_1$):** Spending behaviors carry statistically significant variation.
 * **Result:** The calculated $p$-value fell strictly below our alpha significance threshold ($p < 0.05$). We officially **Rejected the Null Hypothesis**, mathematically validating that these segment differences are real market trends.
 
-![Segment Distribution Plot]("C:\Users\annus\statistical_validation_plot.png")
+![Segment Distribution Plot](Assets/statistical_validation_plot.png)
 
 ---
 
